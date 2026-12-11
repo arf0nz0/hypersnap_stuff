@@ -8,5 +8,4 @@
 
 ## TabbyCats portable lists
 
-- Use caster-list v1 to read, host, or follow TabbyCats lists. [Shared v1 specification](https://github.com/justinquidli/tabbycats/blob/main/docs/caster-list.md) · [Live Tabby Litter JSON](https://tabbycats.party/f/AQYdYbKG.json)
-- Vibeshift's version 2 proposal includes a signed example and test vectors. [Caster-list draft 0.2](https://vibeshift.onchain.cooking/miniapps/vibeshift/caster-lists/DRAFT-02.md)
+Use caster-list v1 to read, host, or follow TabbyCats lists. [Shared v1 specification](https://github.com/justinquidli/tabbycats/blob/main/docs/caster-list.md) · [Live Tabby Litter JSON](https://tabbycats.party/f/AQYdYbKG.json)
