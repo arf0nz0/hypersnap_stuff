@@ -2,6 +2,8 @@
 
 This is a list of hypersnap-compatible clients and applications.
 
+For implementation guides and a live portable list example, see [Client integrations](../client_integrations/).
+
 **Note that this list does not vouch for the security of any project: due diligence projects and developers yourself before trusting any with your keys!** ☝️😺
 
 ## Index
